@@ -1,1 +1,1 @@
-Have a nice day :) :+1: 
+Have a nice day, your HJT team.
