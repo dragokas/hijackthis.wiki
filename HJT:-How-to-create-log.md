@@ -1,14 +1,18 @@
-1. Download and run [HijackThis Fork](https://github.com/dragokas/hijackthis/raw/devel/HiJackThis.exe), Accept the license agreement by pressing "**I Accept**" button:
+1. Download and run [HijackThis Fork](https://github.com/dragokas/hijackthis/raw/devel/HiJackThis.exe), Accept the license agreement by pressing "**I Accept**"
 
-![I_accept](http:/dragokas.com/tools/img/hjt/scan/I_accept.jpg)
+![](https://dragokas.com/tools/img/hjt/scan/I_accept.jpg)
 
-![I_accept](http:/dragokas.com/tools/img/hjt/scan/Notepad.jpg)
+2. Press "Do a system scan and save a logfile" or "Scan" if you see second window:
 
-![I_accept](http:/dragokas.com/tools/img/hjt/scan/SaveLog.jpg)
+![](https://dragokas.com/tools/img/hjt/scan/Scan1.jpg)
+![](https://dragokas.com/tools/img/hjt/scan/Scan2.jpg)
 
-![I_accept](http:/dragokas.com/tools/img/hjt/scan/Scan1.jpg)
+3. After scanning, log file will be opened near the program:
 
-![I_accept](http:/dragokas.com/tools/img/hjt/scan/Scan2.jpg)
+![](https://dragokas.com/tools/img/hjt/scan/Notepad.jpg)
 
-![I_accept](http:/dragokas.com/tools/img/hjt/Scanning.jpg)
+it is to be placed in the topic of helping you.
 
+I you don't see a report, press "Save log..."
+
+![](https://dragokas.com/tools/img/hjt/scan/SaveLog.jpg)
