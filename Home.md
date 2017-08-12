@@ -1,4 +1,4 @@
-Welcome to the hijackthis wiki!
+Welcome to the HiJackThis wiki!
 
 For the list of wiki pages look to the right side ------- >>>>>
 
