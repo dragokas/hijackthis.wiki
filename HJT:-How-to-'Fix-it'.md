@@ -1,6 +1,6 @@
-1. Run HijackThis within AutoLogger's folder: `...\Autologger\HijackThis\HijackThis.exe`
+1. Run HiJackThis within AutoLogger's folder: `...\Autologger\HijackThis\HijackThis.exe`
 
-2. Press "Scan"
+2. Press "**Scan**"
 
 ![](https://dragokas.com/tools/img/hjt/scan/Scan2.jpg)
 
@@ -8,4 +8,4 @@
 
 ![](https://dragokas.com/tools/img/hjt/fix/Fix_checked.jpg)
 
-4. Press "Fix checked"
+4. Press "**Fix checked**" and confirm your choice by pressing "**Yes**"
