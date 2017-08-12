@@ -6,6 +6,6 @@
 
 3. Check mark in the box next to the lines needed (adviced by consultant).
 
-Press "Fix checked"
-
 ![](https://dragokas.com/tools/img/hjt/fix/Fix_checked.jpg)
+
+4. Press "Fix checked"
