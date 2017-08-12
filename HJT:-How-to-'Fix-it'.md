@@ -10,4 +10,4 @@
 
 4. Press "**Fix checked**" and confirm your choice by pressing "**Yes**"
 
-![](https://dragokas.com/tools/img/hjt/scan/Confirm.jpg)
+![](https://dragokas.com/tools/img/hjt/fix/Confirm.jpg)
