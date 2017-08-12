@@ -1,3 +1,3 @@
 Welcome to the hijackthis wiki!
 
-For the list of wiki pages look to the right side  >>>>>
+For the list of wiki pages look to the right side ------- >>>>>
