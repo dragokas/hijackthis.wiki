@@ -8,7 +8,7 @@
 * [Outdated tutorial on Portuguese](https://www.linhadefensiva.org/2005/06/hijackthis-completo/) (for original HJT v2.0.5)
 * [Outdated tutorial on Dutch](https://www.bleepingcomputer.com/tutorials/hoe-gebruik-je-hijackthis/) (for original HJT v2.0.5)
 
-##Short description of sections' purpose
+## Short description of sections' purpose
 
 **Note. 1**: Look full tutorial by links above.
 **Note. 2**: This description available on English and Russian within HiJackThis menu -> Help -> Users' manual -> Sections' description.
