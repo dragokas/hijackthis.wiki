@@ -13,6 +13,6 @@
 
 it is to be placed in the topic of helping you.
 
-I you don't see a report, press "Save log..."
+I you don't see a report, press "**Save log...**"
 
 ![](https://dragokas.com/tools/img/hjt/scan/SaveLog.jpg)
