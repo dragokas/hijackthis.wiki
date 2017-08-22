@@ -2,7 +2,7 @@
 
 ![](https://dragokas.com/tools/img/hjt/scan/I_accept.jpg)
 
-2. Press "Do a system scan and save a logfile" or "Scan" if you see second window:
+2. Press "**Do a system scan and save a logfile**" or "**Scan**" if you see second window:
 
 ![](https://dragokas.com/tools/img/hjt/scan/Scan1.jpg)
 ![](https://dragokas.com/tools/img/hjt/scan/Scan2.jpg)
