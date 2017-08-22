@@ -1,3 +1,7 @@
+## Templates
+  - 
+  - [Сборник шаблонов на английском языке](https://safezone.cc/resources/i-kurs-shabloni-eng.45/)
+
 ### AutoLogger
   - 
   - 
