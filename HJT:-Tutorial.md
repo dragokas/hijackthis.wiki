@@ -407,11 +407,11 @@ This is an undocumented Registry key that contains a list of references to CLSID
 Task Scheduler is a service that can be configured to run an arbitrary process at a specified time or at a certain periodicity. One such setting is called a Job. Job (task) can be run with elevated privileges without requesting UAC, be bound to a specific user, contain the path to the process, arguments, state, and so on. Malware often uses tasks to provide autorun and survive after the process is restarted.
      Tasks can be managed through the Task Scheduler snap-in (taskschd.msc).
      
-     >>> Action taken by HiJackThis:
-      - The task is disabled.
-      - Tasks' process is killed.
-      - The task file and all associated registry keys are deleted.
-      - The executable file of task is NOT deleted.
+ >>> Action taken by HiJackThis:
+  - The task is disabled.
+  - Tasks' process is killed.
+  - The task file and all associated registry keys are deleted.
+  - The executable file of task is NOT deleted.
 
 ----------------------------------------------------------------------------------------------------
      O23 - Windows Services
