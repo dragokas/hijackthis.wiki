@@ -1,4 +1,4 @@
-Before executing the script, it is necessary to [unload antivirus software, anti-spyware, firewalls](https://safezone.cc/threads/kak-vremenno-vygruzit-antivirusnyj-produkt.18577/).
+Before executing the script, it is necessary to unload antivirus software, anti-spyware, firewalls.
 
  * Select the script in the frame that the Helper recommended to you, call the right mouse click and press 'Copy'.
 
