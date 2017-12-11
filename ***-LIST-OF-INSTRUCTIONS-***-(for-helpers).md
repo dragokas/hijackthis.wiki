@@ -3,11 +3,11 @@
   - [Сборник шаблонов на английском языке](https://safezone.cc/resources/i-kurs-shabloni-eng.45/)
 
 ### AutoLogger
-  - [How to make a request for help in the PC cure section?](https://github.com/dragokas/hijackthis/wiki/How-to-make-a-request-for-help-in-the-PC-cure-section%3F) Правила оформления запроса о помощи
+  - [How to make a request for help in the PC cure section?](https://github.com/dragokas/hijackthis/wiki/How-to-make-a-request-for-help-in-the-PC-cure-section%3F) (правила оформления запроса о помощи)
   - 
 
 ### AVZ
-  - [How to execute AVZ script](https://github.com/dragokas/hijackthis/wiki/AVZ:-How-to-execute-script) Как выполнить скрипт в AVZ
+  - [How to execute AVZ script](https://github.com/dragokas/hijackthis/wiki/AVZ:-How-to-execute-script) (как выполнить скрипт в AVZ)
   - 
 
 ### Check Browsers' LNK & ClearLNK
@@ -22,7 +22,7 @@
   - [How to create log](https://github.com/dragokas/hijackthis/wiki/HJT:-How-to-create-log) (как подготовить отчёт)
   - [How to 'Fix it'](https://github.com/dragokas/hijackthis/wiki/HJT:-How-to-'Fix-it') (как "пофиксить")
   - [How to recover item deleted by mistake](https://github.com/dragokas/hijackthis/wiki/HJT:-How-to-recover-item-deleted-by-mistake) (как восстановить ошибочно удалённый элемент)
-  - [How to prepare crash dump](https://github.com/dragokas/hijackthis/wiki/HJT:-Got-error-or-crash-%3F) Как подготовить крэш-дамп.
+  - [How to prepare crash dump](https://github.com/dragokas/hijackthis/wiki/HJT:-Got-error-or-crash-%3F) (как подготовить крэш-дамп)
 
 ### MBAM
   -
