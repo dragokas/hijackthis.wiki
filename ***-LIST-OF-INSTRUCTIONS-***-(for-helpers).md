@@ -3,11 +3,11 @@
   - [Сборник шаблонов на английском языке](https://safezone.cc/resources/i-kurs-shabloni-eng.45/)
 
 ### AutoLogger
-  - 
+  - [How to make a request for help in the PC cure section?](https://github.com/dragokas/hijackthis/wiki/How-to-make-a-request-for-help-in-the-PC-cure-section%3F) Правила оформления запроса о помощи
   - 
 
 ### AVZ
-  - 
+  - [How to execute AVZ script](https://github.com/dragokas/hijackthis/wiki/AVZ:-How-to-execute-script) Как выполнить скрипт в AVZ
   - 
 
 ### Check Browsers' LNK & ClearLNK
