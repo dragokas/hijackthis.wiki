@@ -31,7 +31,7 @@
 
 -------
 
-What do you need to know?
+## What do you need to know?
 
 The Helper gave a recommendation. How can I follow it?
 
@@ -42,8 +42,7 @@ The Helper gave a recommendation. How can I follow it?
 After the treatment, be sure to read the topic ["Recommendations after removing malware"](http://safezone.cc/threads/rekomendacii-posle-udalenija-vredonosnogo-po.16715/) and try to follow the recommendations from this topic.
 
 
-*
-Attention!!!
+### Attention!!!
 If you do not answer in your topic within 10 days of the last received instruction, the topic will be closed. To open a topic, you need to write the PM to one of the member of [VIRUSNET association](https://github.com/VIRUSNET-Association).
 
 -------
