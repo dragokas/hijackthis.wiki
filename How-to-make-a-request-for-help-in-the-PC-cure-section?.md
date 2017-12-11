@@ -22,7 +22,7 @@
 
 ## How to prepare logs?
 
-* Before starting the collection of logs, close (unload) all running programs and temporarily suspend the protection of your antivirus. More detailed information on how to do this can be found in the topic ['How to temporarily unload an antivirus product?'](https://safezone.cc/threads/kak-vremenno-vygruzit-antivirusnyj-produkt.18577/)
+* Before starting the collection of logs, close (unload) all running programs and temporarily suspend the protection of your antivirus.
 * Unpack the archive of the [automatic log collector](https://safezone.cc/resources/autologger-regist-drongo.59/download?version=648) in any folder convenient for you.
 * After unpacking, you will have the file AutoLogger.exe, run it and follow the displayed recommendations.
 * Wait until the log collection is finished.
@@ -36,7 +36,7 @@
 The Helper gave a recommendation. How can I follow it?
 
 1) All necessary utilities for treatment are in the folder AutoLogger
-2) Instruction: [How to execute the AVZ script?]()
+2) Instruction: [How to execute the AVZ script?](https://github.com/dragokas/hijackthis/wiki/AVZ:-How-to-execute-script)
 3) Instruction: [How to "fix" in HiJackThis?](https://github.com/dragokas/hijackthis/wiki/HJT:-How-to-'Fix-it')
 
 After the treatment, be sure to read the topic ["Recommendations after removing malware"](http://safezone.cc/threads/rekomendacii-posle-udalenija-vredonosnogo-po.16715/) and try to follow the recommendations from this topic.
