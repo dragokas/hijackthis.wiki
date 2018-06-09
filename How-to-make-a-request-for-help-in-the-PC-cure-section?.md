@@ -12,7 +12,7 @@
 
 ## Where to begin?
 
-* Register on GitHub;
+* [Register on GitHub](https://github.com/join);
 * [Create a topic](https://github.com/dragokas/hijackthis/issues/new) in the 'Issue' section;
 * Give a meaningful name to the subject, appropriate to the problem;
 * In your first communication, describe in detail the problem that has arisen;
