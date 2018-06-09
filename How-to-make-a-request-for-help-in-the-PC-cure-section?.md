@@ -7,7 +7,7 @@
 * Do not take and ignore during treatment any recommendations received outside the treatment section, as well as in private messages.
 * Do not delete or move any files without the advice of the Helper (VIRUSNET association member).
 * Do not run utilities yourself without the advice of the Helper - this can lead to negative consequences, down to loss of operability of the operating system and loss of user data!
-* If you suspect that your system is infected with malware and need our help, then follow the instructions below:
+* If you suspect that your system is infected by malware and need our help, then follow the instructions below:
 
 
 ## Where to begin?
