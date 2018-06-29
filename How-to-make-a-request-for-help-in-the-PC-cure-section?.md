@@ -43,7 +43,7 @@ After the treatment, be sure to read the topic ["Recommendations after removing 
 
 
 ### Attention!!!
-If you do not answer in your topic within 10 days of the last received instruction, the topic will be closed. To open a topic, you need to write the PM to one of the member of [VIRUSNET association](https://github.com/VIRUSNET-Association).
+If you do not answer in your topic within 10 days of the last received instruction, the topic will be closed. To open a topic, you need to collect fresh logs again and attach them in your old topic.
 
 -------
 © This text is the intellectual property of SafeZone.cc. It is forbidden to fully or partially copy the text without the direct permission of the administration.
