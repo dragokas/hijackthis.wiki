@@ -26,7 +26,7 @@
 * Unpack the archive of the [automatic log collector](https://safezone.cc/resources/autologger-regist-drongo.59/download?version=648) in any folder convenient for you.
 * After unpacking, you will have the file AutoLogger.exe, run it and follow the displayed recommendations.
 * Wait until the log collection is finished.
-* At the end of the work in the folder AutoLogger, located there, where the archive was unpacked, you will find a new archive with your logs. The archive has the name CollectionLog-yyyy.mm.dd-hh.mm. Where yyyy.mm.dd-hh.mm is the date and time the scan was start. For example: CollectionLog-2017.10.30-22.15
+* At the end of the work you will find a new archive with logs, located inside AutoLogger's folder where the archive was unpack. The archive has the name CollectionLog-yyyy.mm.dd-hh.mm. Where yyyy.mm.dd-hh.mm is the date and time the scan was start. For example: CollectionLog-2017.10.30-22.15
 * Attach it to your post by creating a new topic in the ["Issue" section](https://github.com/dragokas/hijackthis/issues).
 
 -------
