@@ -35,7 +35,7 @@
 
 The Helper gave a recommendation. How can I follow it?
 
-1) All necessary utilities for treatment are in the folder AutoLogger
+1) All necessary utilities for treatment are in "AutoLogger" folder
 2) Instruction: [How to execute the AVZ script?](https://github.com/dragokas/hijackthis/wiki/AVZ:-How-to-execute-script)
 3) Instruction: [How to "fix" in HiJackThis?](https://github.com/dragokas/hijackthis/wiki/HJT:-How-to-'Fix-it')
 
