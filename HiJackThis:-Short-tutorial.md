@@ -10,9 +10,11 @@
 
 ## Short description of sections' purpose
 
-**Note. 1**: Look full tutorial by links above.
+**Note. 1**: This tutorial is updated to use with HiJackThis Fork v.2.8.0.50 and newer.
 
-**Note. 2**: This description available on English, Russian and Ukrainian within HiJackThis menu -> Help -> Users' manual -> Sections' description.
+**Note. 2**: Look full tutorial by links above.
+
+**Note. 3**: This description available on English, Russian and Ukrainian within HiJackThis menu -> Help -> Users' manual -> Sections' description.
 
 Sections
 ----------
