@@ -1,7 +1,6 @@
 Run script in AVZ while Internet is **connected**:
 
 > var
-
 > LogPath : string;
 
 ScriptPath : string;
