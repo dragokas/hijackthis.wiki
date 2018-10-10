@@ -1,4 +1,4 @@
-## AdwCleaner
+### AdwCleaner
   
 - Please run adwcleaner.exe
 - In Settings menu scroll down to - Delete AdwCleaner - choose Delete.
