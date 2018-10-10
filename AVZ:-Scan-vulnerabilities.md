@@ -1,7 +1,7 @@
 Run script in AVZ while Internet is **connected**:
 
 > var
-LogPath : string;
+> LogPath : string;
 ScriptPath : string;
 begin
 LogPath := GetAVZDirectory + 'log\avz_log.txt';
