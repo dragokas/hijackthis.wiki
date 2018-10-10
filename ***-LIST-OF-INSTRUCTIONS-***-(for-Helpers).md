@@ -9,6 +9,7 @@
 ### AVZ
   - [How to execute AVZ script](https://github.com/dragokas/hijackthis/wiki/AVZ:-How-to-execute-script) (как выполнить скрипт в AVZ)
   - [How to update safe files](https://github.com/dragokas/hijackthis/wiki/AVZ:-How-to-update-safe-files%3F) (как пополнить список безопасных файлов)
+  - [AVZ: Scan for vulnerabilities](https://github.com/dragokas/hijackthis/wiki/AVZ:-Scan-vulnerabilities) (поиск и закрытие уязвимостей)
 
 ### Check Browsers' LNK & ClearLNK
   -
