@@ -42,3 +42,7 @@
 ### UVs
   - 
   - 
+
+---
+### Other
+  - [Removal of cure software](https://github.com/dragokas/hijackthis/wiki/Removal-of-cure-software) (Удаление программ после лечения)
