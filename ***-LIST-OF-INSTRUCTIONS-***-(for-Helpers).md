@@ -16,7 +16,7 @@
   -
 
 ### FRST
-  - 
+  - [FRST: How to create log](https://github.com/dragokas/hijackthis/wiki/FRST:-How-to-create-log) (как создать лог)
   - 
 
 ### HiJackThis
