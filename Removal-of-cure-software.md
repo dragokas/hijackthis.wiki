@@ -1,6 +1,6 @@
 ### AdwCleaner
   
-- Please double click on **adwcleaner.exe** to run the tool.
+- Double click on **adwcleaner.exe** to run the tool.
 - Go to Settings tab and scroll down to **Remove AdwCleaner**.
 - Press **Remove** button.
 
