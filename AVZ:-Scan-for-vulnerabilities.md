@@ -20,7 +20,9 @@ begin
 end.
 ```
 
-After script ends and if it find vulnerabilities file avz_log.txt will be open in the Notepad and there'll be download links in it. First of all it depends on browsers, Java, Adobe Acrobat/Reader and Adobe Flash Player. You should download and install needful programs if they exist in avz_log.txt.
+After script ends and if it find vulnerabilities file avz_log.txt will be open in the Notepad and there'll be download links in it. 
+First of all it depends on browsers, Java, Adobe Acrobat/Reader and Adobe Flash Player. 
+You must download and install needful programs if they exist in avz_log.txt.
 
 Reboot your PC.
 Run script again to ensure that all vulnerabilities gone.
