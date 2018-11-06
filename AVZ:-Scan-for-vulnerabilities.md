@@ -20,7 +20,7 @@ begin
 end.
 ```
 
-After script ends and if it find vulnerabilities file avz_log.txt will be open in the Notepad and there'll be download links in it. 
+After script ends and if it find vulnerabilities, avz_log.txt file will be open in the Notepad and contains download links.
 First of all it depends on browsers, Java, Adobe Acrobat/Reader and Adobe Flash Player. 
 You must download and install needful programs if they exist in avz_log.txt.
 
