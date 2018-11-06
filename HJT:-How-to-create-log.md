@@ -1,4 +1,4 @@
-1. Download and run [HiJackThis Fork](https://github.com/dragokas/hijackthis/raw/devel/binary/HiJackThis.exe), Accept the license agreement by pressing "**I Accept**"
+1. Download and run [HiJackThis Fork](https://github.com/dragokas/hijackthis/raw/devel/binary/HiJackThis.exe), accept the license agreement by pressing "**I Accept**"
 
 ![](https://dragokas.com/tools/img/hjt/scan/I_accept.jpg)
 
