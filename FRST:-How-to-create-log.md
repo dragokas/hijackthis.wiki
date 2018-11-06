@@ -5,4 +5,4 @@ Please download [Farbar Recovery Scan Tool](https://www.bleepingcomputer.com/dow
 - Right click to run as administrator. When the tool opens click **Yes** to disclaimer.
 - Press **Scan** button.
 - It will produce logs called **FRST.txt** and **Addition.txt** in the same directory the tool is run from.
-- Please attach the logs back here.
+- Please attach the logs in your topic.
