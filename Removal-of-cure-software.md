@@ -1,8 +1,8 @@
 ### AdwCleaner
   
-- Please run adwcleaner.exe
-- In Settings menu scroll down to - Delete AdwCleaner - choose Delete.
-- Confirm deleting pressing Yes.
+- Please double click on **adwcleaner.exe** to run the tool.
+- Go to Settings tab and scroll down to **Remove AdwCleaner**.
+- Press **Remove** button.
 
 ### FRST
 
