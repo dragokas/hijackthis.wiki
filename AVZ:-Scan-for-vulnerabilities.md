@@ -21,7 +21,9 @@ end.
 ```
 
 After script ends and if it find vulnerabilities, avz_log.txt file will be open in the Notepad and contains download links.
+
 First of all it depends on browsers, Java, Adobe Acrobat/Reader and Adobe Flash Player. 
+
 You must download and install needful programs if they exist in avz_log.txt.
 
 Reboot your PC.
