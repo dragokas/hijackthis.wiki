@@ -4,7 +4,7 @@ Before executing the script, it is necessary to unload antivirus software, anti-
 
 ![](https://dragokas.com/tools/img/avz/avz1.png)
 
- * Start AVZ (located in the folder ... Autologger \ AVZ), click File => Run Script.
+ * Start AVZ (located in the folder ... Autologger \ AVZ), click File => Custom Scripts.
 
 ![](https://dragokas.com/tools/img/avz/avz2.png)
 
