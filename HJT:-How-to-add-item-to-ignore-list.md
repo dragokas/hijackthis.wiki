@@ -1,0 +1,12 @@
+Run HiJackThis scan with **"Do a system scan only"** button
+
+1. Mark the box near items you want to ignore during next scan
+
+2. Press **"Add checked to ignore list"** button
+
+3. Confirm your choice by pressing "Yes".
+
+![](https://dragokas.com/tools/img/hjt/ignorelist/checkbox.png)
+
+Selected items will no longer appear in scan log.
+If you want to remove items from ignore list, from the main menu => press Misc Tool => "Ignore list" tab.
