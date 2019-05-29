@@ -10,4 +10,5 @@ Run HiJackThis scan with **"Do a system scan only"** button
 
 Selected items will no longer appear in scan log.
 
-If you want to remove items from ignore list: go to main menu => press "Misc Tools" => "Ignore list" tab.
+Note: if you want to remove items from ignore list:
+go to main menu => press "Misc Tools" => "Ignore list" tab.
