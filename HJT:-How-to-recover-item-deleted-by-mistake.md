@@ -1,4 +1,8 @@
-1. Press button "**Config**"
+**Temporarily** disable your antivirus software.
+
+1. Run HiJackThis, press button "**Config**"
+
+Note: if you can't found this window, press "Main menu" button
 
 ![](https://dragokas.com/tools/img/hjt/restore/Config.jpg)
 
