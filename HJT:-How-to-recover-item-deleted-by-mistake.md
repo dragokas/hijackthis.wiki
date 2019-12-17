@@ -2,7 +2,7 @@
 
 1. Run HiJackThis, press button "**Config**"
 
-Note: if you can't found this window, press "Main menu" button
+Note: if you can't find this window, press "List of Backups" button
 
 ![](https://dragokas.com/tools/img/hjt/restore/Config.jpg)
 
