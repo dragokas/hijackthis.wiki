@@ -4,7 +4,7 @@
 
 Note: if you can't find this button, press "**List of Backups**" button instead
 
-![](https://dragokas.com/tools/img/hjt/restore/Config.jpg)
+![](https://dragokas.com/tools/img/hjt/restore/Config.png)
 
 2. Select tab "**Backups**",
 check marks in the boxes next to the items needed to restore,
