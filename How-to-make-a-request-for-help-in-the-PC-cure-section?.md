@@ -26,7 +26,7 @@
 * Unpack the archive of the [automatic log collector](https://tools.safezone.cc/drongo/test/AutoLogger-test.zip) in any folder convenient for you.
 * After unpacking, you will have the file AutoLogger.exe, run it and follow the displayed recommendations.
 * Wait until the log collection is finished.
-* At the end of the work you will find a new archive with logs, located inside AutoLogger's folder where the archive was unpack. The archive has the name CollectionLog-yyyy.mm.dd-hh.mm. Where yyyy.mm.dd-hh.mm is the date and time the scan was start. For example: CollectionLog-2017.10.30-22.15
+* At the end of the work you will find a new archive with logs, located inside AutoLogger's folder where the archive was unpacked. The archive has the name CollectionLog-yyyy.mm.dd-hh.mm. Where yyyy.mm.dd-hh.mm is the date and time the scan was started. For example: CollectionLog-2017.10.30-22.15
 * Attach it to your post by creating a new topic in the ["Issue" section](https://github.com/dragokas/hijackthis/issues).
 
 See also FAQ under the spoiler here:
@@ -46,8 +46,8 @@ After the treatment, be sure to read the topic ["Recommendations after removing 
 
 
 ### Attention!!!
-If you do not answer in your topic within 10 days of the last received instruction, the topic will be closed. To open a topic, you need to collect fresh logs again and attach them in your old topic.
+If you do not answer your topic within 10 days of the last received instruction, the topic will be closed. To open a topic, you need to collect fresh logs again and attach them to your old topic.
 
 -------
 © This text is the intellectual property of SafeZone.cc. It is forbidden to fully or partially copy the text without the direct permission of the administration.
-Version of the rules: v9.1 10/30/2017
+A version of the rules: v9.1 10/30/2017
