@@ -4,7 +4,7 @@
 
 ![](https://dragokas.com/tools/img/hjt/scan/Scan2.jpg)
 
-3. Check mark in the box next to the lines needed (adviced by consultant).
+3. Check mark in the box next to the lines needed (advised by the consultant).
 
 ![](https://dragokas.com/tools/img/hjt/fix/Fix_checked.jpg)
 
