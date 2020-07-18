@@ -6,7 +6,7 @@
 * Do not follow instructions that are prepared for another user, as this can damage your operating system.
 * Do not take and ignore during treatment any recommendations received outside the treatment section, as well as in private messages.
 * Do not delete or move any files without the advice of the Helper ([VIRUSNET association member](https://github.com/VIRUSNET-Association)).
-* Do not run utilities yourself without the advice of the Helper - this can lead to negative consequences, down to loss of operability of the operating system and loss of user data!
+* Do not run utilities yourself without the advice of the Helper - this can lead to negative consequences, down to a loss of operability of the operating system and loss of user data!
 * If you suspect that your system is infected by malware and you need our help, then follow the instructions below:
 
 
@@ -26,7 +26,7 @@
 * Unpack the archive of the [automatic log collector](https://tools.safezone.cc/drongo/test/AutoLogger-test.zip) in any folder convenient for you.
 * After unpacking, you will have the file AutoLogger.exe, run it and follow the displayed recommendations.
 * Wait until the log collection is finished.
-* At the end of the work you will find a new archive with logs, located inside AutoLogger's folder where the archive was unpacked. The archive has the name CollectionLog-yyyy.mm.dd-hh.mm. Where yyyy.mm.dd-hh.mm is the date and time the scan was started. For example: CollectionLog-2017.10.30-22.15
+* At the end of the work, you will find a new archive with logs, located inside AutoLogger's folder where the archive was unpacked. The archive has the name CollectionLog-yyyy.mm.dd-hh.mm. Where yyyy.mm.dd-hh.mm is the date and time the scan was started. For example: CollectionLog-2017.10.30-22.15
 * Attach it to your post by creating a new topic in the ["Issue" section](https://github.com/dragokas/hijackthis/issues).
 
 See also FAQ under the spoiler here:
