@@ -7,11 +7,11 @@
 ![](https://dragokas.com/tools/img/hjt/scan/Scan1.jpg)
 ![](https://dragokas.com/tools/img/hjt/scan/Scan2.jpg)
 
-3. After scanning, log file will be opened near the program:
+3. After scanning, the log file will be opened near the program:
 
 ![](https://dragokas.com/tools/img/hjt/scan/Notepad.jpg)
 
-it is to be placed in the topic of helping you.
+it is to be placed on the topic of helping you.
 
 If you don't see a report, press "**Save log...**"
 
