@@ -1,4 +1,4 @@
-Run script in AVZ while Internet is **connected**:
+Run the script in AVZ while the Internet is **connected**:
 
 ```
 var
@@ -20,11 +20,11 @@ begin
 end.
 ```
 
-After script ends and if it find vulnerabilities, avz_log.txt file will be open in the Notepad and contains download links.
+After script ends and if it finds vulnerabilities, avz_log.txt file will be open in the Notepad and contains download links.
 
-First of all it depends on browsers, Java, Adobe Acrobat/Reader and Adobe Flash Player. 
+First of all, it depends on browsers, Java, Adobe Acrobat/Reader, and Adobe Flash Player. 
 
 You must download and install needful programs if they exist in avz_log.txt.
 
 Reboot your PC.
-Run script again to ensure that all vulnerabilities gone.
+Run the script again to ensure that all vulnerabilities are gone.
