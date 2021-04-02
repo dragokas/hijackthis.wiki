@@ -1,4 +1,4 @@
-**Please update the AVZ safe files database:**
+**Please update the AVZ safe database files:**
 
 1. Start AVZ - e.g. from \AutoLogger\AV\av_z.exe or download it [from here](https://z-oleg.com/secur/avz/download/avz5.zip).
 2. Execute the database update by following the menu **Files -> Update database**
