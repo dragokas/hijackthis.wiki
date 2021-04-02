@@ -1,7 +1,7 @@
 **Please update the AVZ safe files database:**
 
 
-1. Sart AVZ.
+1. Start AVZ - e.g. from \AutoLogger\AV\av_z.exe or download it [from here](https://z-oleg.com/secur/avz/download/avz5.zip).
 2. Execute database update by going through menu **Files -> Update database**
 3. Close all of the applications and start the Internet Browser you use in your system (for example **Internet Explorer**, **FireFox**, **Opera**, etc. – if several are installed on the system - start all of the browsers so that AVZ would analyze all of the plug-ins and extensions used).
 4. In AVZ menu select **File – Standard scripts**. Select script 8 in an opened window (_"Collection not recognized and suspicious files"_) and click _"Execute selected scripts"_. This should take 1-5 minutes. As a result, there will be created folder _LOG_ inside of the AVZ folder and an archive named **_virusinfo_files_<PC_name>.zip_**
