@@ -23,7 +23,9 @@
 ## How to prepare logs?
 
 * Before starting the collection of logs, close (unload) all running programs and temporarily suspend the protection of your antivirus.
-* Unpack the archive of the [automatic log collector](https://tools.safezone.cc/drongo/AutoLogger/AutoLogger.zip) in any folder convenient for you.
+* Visit SafeZone resource page of "AutoLogger" and download it by pressing the orange button "Перейти к скачиванию" in the upper right corner:
+[](dragokas.com/www/tools/img/hjt/autologger_link.jpg)
+* Unpack the archive of the AutoLogger (automatic log collector) in any folder convenient for you.
 * After unpacking, you will have the file AutoLogger.exe, run it and follow the displayed recommendations.
 * Wait until the log collection is finished.
 * At the end of the work, you will find a new archive with logs, located inside AutoLogger's folder where the archive was unpacked. The archive has the name CollectionLog-yyyy.mm.dd-hh.mm. Where yyyy.mm.dd-hh.mm is the date and time the scan was started. For example: CollectionLog-2017.10.30-22.15
