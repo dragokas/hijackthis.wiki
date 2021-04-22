@@ -23,7 +23,7 @@
 ## How to prepare logs?
 
 * Before starting the collection of logs, close (unload) all running programs and temporarily suspend the protection of your antivirus.
-* Visit SafeZone resource page of "AutoLogger" and download it by pressing the orange button "Перейти к скачиванию" in the upper right corner:
+* Visit ["AutoLogger" resource page](https://safezone.cc/resources/autologger-regist-drongo.59/) at **SafeZone.cc** and download it by pressing the orange button "Перейти к скачиванию" in the upper right corner:
 ![](https://dragokas.com/tools/img/hjt/autologger_link.jpg)
 * Unpack the archive of the AutoLogger (automatic log collector) in any folder convenient for you.
 * After unpacking, you will have the file AutoLogger.exe, run it and follow the displayed recommendations.
