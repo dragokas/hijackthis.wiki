@@ -41,7 +41,7 @@ https://safezone.cc/resources/autologger-regist-drongo.59/field?field=FAQ
 
 The Helper gave a recommendation. How can I follow it?
 
-1) All necessary utilities for treatment are in "AutoLogger" folder
+1) All necessary utilities for treatment are located in "AutoLogger" folder
 2) Instruction: [How to execute the AVZ script?](https://github.com/dragokas/hijackthis/wiki/AVZ:-How-to-execute-script)
 3) Instruction: [How to "fix" in HiJackThis?](https://github.com/dragokas/hijackthis/wiki/HJT:-How-to-'Fix-it')
 
