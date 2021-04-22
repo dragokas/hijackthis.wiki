@@ -16,6 +16,7 @@
 * [Create a topic](https://github.com/dragokas/hijackthis/issues/new) in the 'Issue' section;
 * Give a meaningful name to the subject, appropriate to the problem;
 * In your first communication, describe in detail the problem that has arisen;
+* Prepare the Logs (see below).
 * Attach the file(s) you received in preparation for the treatment to your message by clicking 'selecting item' hyperlink, located under the input window in the message editor.
 * Wait for the answer of the Helper, clearly follow all his instructions.
 
@@ -28,7 +29,7 @@
 * Unpack the archive of the AutoLogger in any folder convenient for you.
 * After unpacking, you will have the file AutoLogger.exe, run it and follow the displayed recommendations.
 * Wait until the log collection is finished.
-* At the end of the work, you will find a new archive with logs, located inside AutoLogger's folder where the archive was unpacked. The archive has the name CollectionLog-yyyy.mm.dd-hh.mm. Where yyyy.mm.dd-hh.mm is the date and time the scan was started. For example: CollectionLog-2017.10.30-22.15
+* At the end of the work, you will find a new archive with logs, located inside AutoLogger's folder where the archive was unpacked. The archive has the name **CollectionLog-yyyy.mm.dd-hh.mm**. Where yyyy.mm.dd-hh.mm is the date and time the scan was started. For example: CollectionLog-2017.10.30-22.15
 * Attach it to your post by creating a new topic in the ["Issue" section](https://github.com/dragokas/hijackthis/issues).
 
 See also FAQ under the spoiler here:
