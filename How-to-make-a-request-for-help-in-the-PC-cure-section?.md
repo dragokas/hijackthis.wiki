@@ -19,7 +19,6 @@
 * Prepare the Logs (see below).
 * Attach the file(s) you received in preparation for the treatment to your message by clicking 'selecting item' hyperlink, located under the input window in the message editor.
 * Wait for the answer of the Helper, clearly follow all his instructions.
-![](https://dragokas.com/tools/img/hjt/log_attach.png)
 
 ## How to prepare logs?
 
@@ -31,6 +30,7 @@
 * Wait until the log collection is finished.
 * At the end of the work, you will find a new archive with logs, located inside AutoLogger's folder where the archive was unpacked. The archive has the name **CollectionLog-yyyy.mm.dd-hh.mm**. Where yyyy.mm.dd-hh.mm is the date and time the scan was started. For example: CollectionLog-2017.10.30-22.15
 * Attach it to your post by creating a new topic in the ["Issue" section](https://github.com/dragokas/hijackthis/issues).
+![](https://dragokas.com/tools/img/hjt/log_attach.png)
 
 See also FAQ under the spoiler here:
 https://safezone.cc/resources/autologger-regist-drongo.59/field?field=FAQ
