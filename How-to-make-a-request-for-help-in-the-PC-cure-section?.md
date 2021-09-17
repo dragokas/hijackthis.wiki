@@ -19,7 +19,7 @@
 * Prepare the Logs (see below).
 * Attach the file(s) you received in preparation for the treatment to your message by clicking 'selecting item' hyperlink, located under the input window in the message editor.
 * Wait for the answer of the Helper, clearly follow all his instructions.
-
+![](https://dragokas.com/tools/img/hjt/log_attach.png)
 
 ## How to prepare logs?
 
