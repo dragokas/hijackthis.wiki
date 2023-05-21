@@ -4,7 +4,7 @@
 
 2. Press "**Do a system scan and save a logfile**" or "**Scan**" if you see second window:
 
-![](https://dragokas.com/tools/img/hjt/scan/Scan0.jpg)
+![](https://dragokas.com/tools/img/hjt/scan/ScanM.jpg)
 ![](https://dragokas.com/tools/img/hjt/scan/Scan2.jpg)
 
 3. After scanning, the log file will be opened near the program:
