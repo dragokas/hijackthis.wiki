@@ -32,6 +32,6 @@ The walkaround is the following:
 
 ![image](https://github.com/dragokas/hijackthis/assets/19956568/48945d3a-3bbc-4d90-90c1-a3607516f7e1)
 
+Also the digital signature verification should fully be passed:
 
-
-
+![image](https://github.com/dragokas/hijackthis/assets/19956568/10908011-47cb-44aa-b5a9-8c652969669b)
