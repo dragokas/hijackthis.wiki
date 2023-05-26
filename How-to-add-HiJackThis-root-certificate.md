@@ -35,3 +35,5 @@ The walkaround is the following:
 Also the digital signature verification should fully be passed:
 
 ![image](https://github.com/dragokas/hijackthis/assets/19956568/10908011-47cb-44aa-b5a9-8c652969669b)
+
+> If you even want to remove this certificate for some reason, you may do it with Win + R, and run "certmgr.msc" snap-in
