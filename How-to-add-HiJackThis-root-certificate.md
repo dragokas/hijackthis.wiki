@@ -6,3 +6,32 @@ The walkaround is the following:
 
 ![image](https://github.com/dragokas/hijackthis/assets/19956568/d6a10a89-2dce-40c8-a03d-f94da83bf336)
 
+ - Open "Digital signature" tab, select any of 2 signatures and press "Details" button
+
+![image](https://github.com/dragokas/hijackthis/assets/19956568/5b460d4a-d042-4378-96ea-7d5eae0ee88f)
+
+ - Press "View certificate" button
+
+![image](https://github.com/dragokas/hijackthis/assets/19956568/4ffd93cf-9811-40c8-b3a7-76944c165280)
+
+ - Press "Install certificate" button
+
+![image](https://github.com/dragokas/hijackthis/assets/19956568/78c85d0b-fdcd-4af1-b0e6-df9e5a0aa65a)
+
+ - Select "Local machine" and press "Next" button
+
+![image](https://github.com/dragokas/hijackthis/assets/19956568/a2499079-7deb-405a-9441-4945ac8d3616)
+
+ - Apply with "Yes" if UAC window is appeared
+ - Select "Place all certificates in the following storage", then press "Browse..." button and select "Trusted root certificate authorities", then click "OK", "Next" and "Finish".
+
+![image](https://github.com/dragokas/hijackthis/assets/19956568/430ac3de-379d-4abe-a948-97ea84ca5b5c)
+
+ - Now you may close all windows.
+ - When you run HiJackThis.exe, the following publisher and description should appear:
+
+![image](https://github.com/dragokas/hijackthis/assets/19956568/48945d3a-3bbc-4d90-90c1-a3607516f7e1)
+
+
+
+
