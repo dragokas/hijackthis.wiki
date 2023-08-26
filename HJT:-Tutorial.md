@@ -1,12 +1,12 @@
 ### **Tutorial on 'HiJackThis'**
 
 ## Short version:
-* [English version at dragokas.com](http://dragokas.com/tools/help/hjt_tutorial.html)
+* [In English at dragokas.com](http://dragokas.com/tools/help/hjt_tutorial.html)
 
 ## Full version:
 
-* English version (translation is in progress)
-* [Russian version (New & improved)](https://regist.safezone.cc/hijackthis_help/hijackthis.html)
+* In English version (translation is in progress)
+* [In Russian (New & improved)](https://regist.safezone.cc/hijackthis_help/hijackthis.html)
 * [Latest additions in Russian](https://safezone.cc/threads/dopolnenie-v-rukovodstvo-po-hijackthis-fork.27470/)
 
 ## Old tutorial
