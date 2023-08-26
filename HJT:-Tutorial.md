@@ -5,8 +5,8 @@
 
 ## Full version:
 
-* [New & improved tutorial in Russian](https://regist.safezone.cc/hijackthis_help/hijackthis.html)
-* New & improved tutorial in English (translation is in progress)
+* English version (translation is in progress)
+* [Russian version (New & improved)](https://regist.safezone.cc/hijackthis_help/hijackthis.html)
 * [Latest additions in Russian](https://safezone.cc/threads/dopolnenie-v-rukovodstvo-po-hijackthis-fork.27470/)
 
 ## Old tutorial
