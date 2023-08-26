@@ -5,7 +5,7 @@
 
 ## Full version:
 
-* In English version (translation is in progress)
+* In English (translation is in progress)
 * [In Russian (New & improved)](https://regist.safezone.cc/hijackthis_help/hijackthis.html)
 * [Latest additions in Russian](https://safezone.cc/threads/dopolnenie-v-rukovodstvo-po-hijackthis-fork.27470/)
 
