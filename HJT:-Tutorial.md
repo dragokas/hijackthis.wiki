@@ -1,4 +1,4 @@
-### **Tutorial on 'HiJackThis'**
+### **Tutorial on 'HiJackThis+'**
 
 ## Short version:
 * [English](http://dragokas.com/tools/help/hjt_tutorial.html)
