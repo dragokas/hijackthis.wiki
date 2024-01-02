@@ -24,7 +24,7 @@
 
 ### HiJackThis
   - [How to create log](https://github.com/dragokas/hijackthis/wiki/HJT:-How-to-create-log) (как подготовить отчёт)
-  - [How to 'Fix it'](https://github.com/dragokas/hijackthis/wiki/HJT:-How-to-'Fix-it') (как "пофиксить")
+  - [How to Fix it](https://github.com/dragokas/hijackthis/wiki/HJT:-How-to-Fix-it) (как "пофиксить")
   - [How to recover item deleted by mistake](https://github.com/dragokas/hijackthis/wiki/HJT:-How-to-recover-item-deleted-by-mistake) (как восстановить ошибочно удалённый элемент)
   - [How to prepare crash dump](https://github.com/dragokas/hijackthis/wiki/HJT:-Got-error-or-crash-%3F) (как подготовить крэш-дамп)
 
