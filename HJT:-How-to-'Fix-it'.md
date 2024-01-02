@@ -2,9 +2,7 @@
 
 2. Press "**Scan**"
 
-![](https://dragokas.com/tools/img/hjt/scan/Scan2.jpg)
-
-![image](https://github.com/dragokas/hijackthis/assets/19956568/198822f8-6c1d-497c-b7f5-0384065df4b5)
+![image](https://github.com/dragokas/hijackthis/assets/19956568/74fb3f88-6fdd-4ec9-a28f-23987970f61e)
 
 3. Set mark in the box next to the lines needed (advised by the consultant).
 
