@@ -15,7 +15,6 @@ Translated versions of the old tutorial (HJT v2.0.5).
 
 **Warning: These contain a lot of mistakes and are outdated in general, not suitable for the newer HiJackThis Fork by Dragokas**
 * [English version](https://www.bleepingcomputer.com/tutorials/how-to-use-hijackthis/)
-* [French version](https://www.bleepingcomputer.com/tutorials/comment-utiliser-hijackthis/)
 * [German version](https://www.bleepingcomputer.com/tutorials/wie-hijackthis-genutzt-wird-um/)
 * [Spanish version](https://www.bleepingcomputer.com/tutorials/como-usar-hijackthis/)
 * [Portuguese version](https://www.linhadefensiva.org/2005/06/hijackthis-completo/)
