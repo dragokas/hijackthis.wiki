@@ -5,10 +5,10 @@
 
 ## Full version:
 
-* In English (translation is in progress)
 * [In French](https://regist.safezone.cc/hijackthis_help/hijackthis_fr.html)
 * [In Russian](https://regist.safezone.cc/hijackthis_help/hijackthis.html)
 * [In Russian](https://safezone.cc/threads/dopolnenie-v-rukovodstvo-po-hijackthis-fork.27470/) (Additions)
+* In English (translation is in progress)
 
 ## Old tutorial
 Translated versions of the old tutorial (HJT v2.0.5).
