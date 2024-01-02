@@ -1,6 +1,6 @@
 1. Run HiJackThis within AutoLogger's folder: `...\Autologger\HiJackThis\HiJackThis.exe`
 
-2. Press "**Scan**"
+2. Press "**Do a system scan only**"
 
 ![image](https://github.com/dragokas/hijackthis/assets/19956568/74fb3f88-6fdd-4ec9-a28f-23987970f61e)
 
