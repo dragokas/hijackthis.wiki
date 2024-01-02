@@ -13,8 +13,8 @@
 ## Old tutorial
 
 **Warning: These contain a lot of mistakes and are outdated in general, not suitable for the newer HiJackThis+ by Dragokas**
-* [English version](https://www.bleepingcomputer.com/tutorials/how-to-use-hijackthis/)
-* [German version](https://www.bleepingcomputer.com/tutorials/wie-hijackthis-genutzt-wird-um/)
-* [Spanish version](https://www.bleepingcomputer.com/tutorials/como-usar-hijackthis/)
-* [Portuguese version](https://www.linhadefensiva.org/2005/06/hijackthis-completo/)
-* [Dutch version](https://www.bleepingcomputer.com/tutorials/hoe-gebruik-je-hijackthis/)
+* [In English](https://www.bleepingcomputer.com/tutorials/how-to-use-hijackthis/)
+* [In German](https://www.bleepingcomputer.com/tutorials/wie-hijackthis-genutzt-wird-um/)
+* [In Spanish](https://www.bleepingcomputer.com/tutorials/como-usar-hijackthis/)
+* [In Portuguese](https://www.linhadefensiva.org/2005/06/hijackthis-completo/)
+* [In Dutch](https://www.bleepingcomputer.com/tutorials/hoe-gebruik-je-hijackthis/)
