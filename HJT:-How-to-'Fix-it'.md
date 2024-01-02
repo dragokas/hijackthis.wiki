@@ -1,4 +1,4 @@
-1. Run HiJackThis within AutoLogger's folder: `...\Autologger\HijackThis\HijackThis.exe`
+1. Run HiJackThis within AutoLogger's folder: `...\Autologger\HiJackThis\HiJackThis.exe`
 
 2. Press "**Scan**"
 
