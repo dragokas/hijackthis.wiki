@@ -1,0 +1,1 @@
+Please, see: https://github.com/dragokas/hijackthis/wiki/HJT:-How-to-Fix-it
