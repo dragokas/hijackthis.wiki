@@ -1,7 +1,7 @@
 ### **Tutorial on 'HiJackThis'**
 
 ## Short version:
-* [In English at dragokas.com](http://dragokas.com/tools/help/hjt_tutorial.html)
+* [In English](http://dragokas.com/tools/help/hjt_tutorial.html)
 
 ## Full version:
 
