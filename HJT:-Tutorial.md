@@ -8,7 +8,6 @@
 * In English (translation is in progress)
 * [In Russian (New & improved)](https://regist.safezone.cc/hijackthis_help/hijackthis.html)
 * [In French](https://regist.safezone.cc/hijackthis_help/hijackthis_fr.html)
-
 * [Latest additions in Russian](https://safezone.cc/threads/dopolnenie-v-rukovodstvo-po-hijackthis-fork.27470/)
 
 ## Old tutorial
