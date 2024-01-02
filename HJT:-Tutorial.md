@@ -11,7 +11,6 @@
 * In English (translation is in progress)
 
 ## Old tutorial
-Translated versions of the old tutorial (HJT v2.0.5).
 
 **Warning: These contain a lot of mistakes and are outdated in general, not suitable for the newer HiJackThis+ by Dragokas**
 * [English version](https://www.bleepingcomputer.com/tutorials/how-to-use-hijackthis/)
