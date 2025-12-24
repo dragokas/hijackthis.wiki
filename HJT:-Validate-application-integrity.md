@@ -1,4 +1,3 @@
-
 To validate the integrity of the HiJackThis+ application, you need to follow 2 steps:
 
 *Step 1)*
@@ -13,7 +12,7 @@ or
 ```
 
 Both are correct.
-In the second case, the contents of file has been verified successfully, hovewer it has warning about outdated certificate, because I don't have the money to buy or renew it.
+In the second case, the contents of file has been verified successfully, hovewer it has warning about outdated certificate, because I don't own that much money to buy or renew it. It's unreasonable for the free software that does not generate donations.
 
 *Step 2)*
 
